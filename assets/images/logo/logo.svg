@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80" fill="none">
+  <!-- خلفية رمزية -->
+  <defs>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F2744"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- أيقونة الشعار: درع الأمان وشاحنة النقل وحركة السرعة -->
+  <g transform="translate(10, 8)" filter="url(#shadow)">
+    <!-- درع الأمان الدائري المنحني -->
+    <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#brandGrad)"/>
+    
+    <!-- خطوط السرعة الذهبية -->
+    <path d="M12 24 L22 24" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M8 32 L18 32" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M12 40 L24 40" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- شاحنة النقل الاحترافية -->
+    <g fill="#FFFFFF" transform="translate(18, 16)">
+      <!-- كابينة الشاحنة والصندوق -->
+      <path d="M2 8 C2 6.895 2.895 6 4 6 L22 6 C23.105 6 24 6.895 24 8 L24 24 L2 24 Z" fill="#FFFFFF"/>
+      <path d="M24 12 L30 12 C31.105 12 32 12.895 32 14 L34 20 C34.5 21 34 24 32.5 24 L24 24 Z" fill="#E2E8F0"/>
+      <!-- نافذة الكابينة -->
+      <path d="M26 14 L29.5 14 L31 18 L26 18 Z" fill="#1E3A8A"/>
+      <!-- شريط ذهبي جانبي -->
+      <rect x="4" y="14" width="18" height="3" rx="1.5" fill="url(#goldGrad)"/>
+      <!-- العجلات -->
+      <circle cx="8" cy="24" r="4.5" fill="#0F2744"/>
+      <circle cx="8" cy="24" r="2" fill="url(#goldGrad)"/>
+      <circle cx="26" cy="24" r="4.5" fill="#0F2744"/>
+      <circle cx="26" cy="24" r="2" fill="url(#goldGrad)"/>
+    </g>
+  </g>
+
+  <!-- النصوص العربية الرسمية -->
+  <g transform="translate(86, 0)">
+    <!-- كلمة رحلان بخط عربي عريض وواضح -->
+    <text x="0" y="44" font-family="'Cairo', 'Tajawal', sans-serif" font-size="34" font-weight="900" fill="#0F2744" letter-spacing="-0.5">رَحْــــلَان</text>
+    
+    <!-- نقطة وحلية ذهبية فوق الحرف -->
+    <circle cx="58" cy="18" r="4" fill="url(#goldGrad)"/>
+    
+    <!-- الوصف التوضيحي للعلامة -->
+    <text x="2" y="64" font-family="'Cairo', 'Tajawal', sans-serif" font-size="13" font-weight="700" fill="#D97706" letter-spacing="0.2">لنقل العفش والأثاث بجدة</text>
+    
+    <!-- فاصل جمالي صغير -->
+    <rect x="156" y="55" width="28" height="2" rx="1" fill="#CBD5E1"/>
+    <text x="190" y="64" font-family="'Cairo', 'Tajawal', sans-serif" font-size="11" font-weight="600" fill="#64748B">خدمة 24 ساعة</text>
+  </g>
+</svg>

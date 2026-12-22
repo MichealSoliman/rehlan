@@ -1,0 +1,11 @@
+# robots.txt for Rahlan Furniture Moving (شركة رحلان لنقل العفش بجدة)
+# https://rehlan.com/
+
+User-agent: *
+Allow: /
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+
+# Sitemap location
+Sitemap: https://rehlan.com/sitemap.xml

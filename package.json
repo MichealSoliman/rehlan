@@ -1,0 +1,25 @@
+{
+  "name": "rahlan-furniture-moving",
+  "version": "1.0.0",
+  "description": "الموقع الرسمي لشركة رحلان لنقل العفش والأثاث بجدة - موقع متكامل ومُهيأ لمحركات البحث (SEO)",
+  "main": "index.html",
+  "scripts": {
+    "build:css": "npx tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify",
+    "watch:css": "npx tailwindcss -i ./src/input.css -o ./assets/css/style.css --watch",
+    "test:seo": "node scripts/validate-seo.js"
+  },
+  "keywords": [
+    "نقل عفش جدة",
+    "شركة نقل أثاث بجدة",
+    "تغليف عفش جدة",
+    "فك وتركيب أثاث جدة",
+    "دينا نقل عفش جدة"
+  ],
+  "author": "شركة رحلان لنقل العفش",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.6.1",
+    "postcss": "^8.5.31",
+    "tailwindcss": "^3.4.19"
+  }
+}

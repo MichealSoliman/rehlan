@@ -1,0 +1,10 @@
+/* TEAM */
+  Website: شركة رحلان لنقل العفش بجدة (Rahlan Furniture Moving)
+  Contact: info@rahlan-moving.com
+  Location: جدة، المملكة العربية السعودية (Jeddah, Saudi Arabia)
+  Language: العربية (Arabic)
+
+/* SITE */
+  Standards: HTML5, CSS3 (Tailwind CSS), Vanilla JavaScript
+  Components: Schema.org JSON-LD, SEO Best Practices, Mobile-First Design
+  Fonts: Cairo, Tajawal (Google Fonts)

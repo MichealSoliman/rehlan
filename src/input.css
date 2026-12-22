@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Tajawal', 'IBM Plex Sans Arabic', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    direction: rtl;
+    text-align: right;
+    letter-spacing: -0.012em;
+  }
+  
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white font-normal;
+  }
+
+  /* توسيط جميع الحاويات تلقائياً في الشاشات العريضة والمتوسطة والصغيرة لمنع انحراف التصميم */
+  .container {
+    width: 100% !important;
+    margin-inline-start: auto !important;
+    margin-inline-end: auto !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.5rem !important;
+      padding-right: 1.5rem !important;
+    }
+  }
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2rem !important;
+      padding-right: 2rem !important;
+      max-width: 1280px !important;
+    }
+  }
+  @media (min-width: 1280px) {
+    .container {
+      max-width: 1280px !important;
+    }
+  }
+}
+
+@layer components {
+  /* أزرار الإجراء السريع CTA بتصميم راقٍ ومتوازن */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:text-base font-medium text-white bg-brand-800 hover:bg-brand-900 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-brand-500/40;
+  }
+  
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:text-base font-medium text-slate-900 bg-gold-400 hover:bg-gold-500 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-gold-400/50;
+  }
+  
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:text-base font-medium text-slate-700 bg-white hover:bg-slate-50 border border-slate-200 hover:border-slate-300 rounded-xl transition-all duration-200 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-slate-200;
+  }
+
+  .btn-whatsapp {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm sm:text-base font-medium text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-emerald-500/40;
+  }
+  
+  /* بطاقات الخدمات والميزات */
+  .service-card {
+    @apply bg-white rounded-2xl p-6 border border-slate-100 shadow-card hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between h-full;
+  }
+
+  /* أسئلة وأجوبة Accordion */
+  .faq-item {
+    @apply bg-white rounded-xl border border-slate-200 overflow-hidden transition-all duration-200 mb-3;
+  }
+  
+  .faq-question {
+    @apply w-full flex items-center justify-between p-5 text-right font-bold text-slate-900 hover:text-brand-800 cursor-pointer focus:outline-none focus:bg-slate-50 transition-colors;
+  }
+
+  .faq-icon {
+    @apply w-6 h-6 flex-shrink-0 transition-transform duration-300 text-gold-600;
+  }
+
+  .faq-item.active .faq-icon {
+    @apply rotate-180;
+  }
+  
+  .faq-answer {
+    @apply max-h-0 overflow-hidden px-6 text-slate-600 text-sm leading-relaxed transition-all duration-300 ease-out;
+  }
+
+  .faq-item.active .faq-answer {
+    @apply max-h-96 pb-5 pt-0 block;
+  }
+  
+  /* شارات التمييز */
+  .badge-pill {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 border border-brand-200/60;
+  }
+
+  .badge-gold {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-gold-50 text-gold-800 border border-gold-200;
+  }
+
+  .badge-emerald {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200;
+  }
+
+  /* الحاوية المتنقلة (Mobile Drawer) */
+  .mobile-drawer-overlay {
+    @apply fixed inset-0 bg-brand-950/60 backdrop-blur-sm z-50 opacity-0 pointer-events-none transition-opacity duration-300;
+  }
+  .mobile-drawer-overlay.active {
+    @apply opacity-100 pointer-events-auto;
+  }
+
+  .mobile-drawer {
+    @apply fixed top-0 bottom-0 right-0 w-80 max-w-full bg-white z-50 p-6 shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col justify-between overflow-y-auto;
+  }
+  .mobile-drawer.active {
+    @apply translate-x-0;
+  }
+
+  /* شريط الإجراءات السريع على الهاتف */
+  .floating-cta-bar {
+    @apply fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 flex gap-3 z-40 shadow-floating md:hidden;
+  }
+
+  /* زر الواتساب العائم على الشاشات الكبيرة */
+  .desktop-whatsapp-float {
+    @apply hidden md:inline-flex fixed bottom-8 left-8 z-40 items-center gap-2.5 bg-whatsapp text-white py-3.5 px-6 rounded-full shadow-floating font-bold text-base hover:-translate-y-1 transition-all duration-300 hover:shadow-2xl hover:bg-emerald-600;
+  }
+
+  /* فتات الخبز (Breadcrumbs) */
+  .breadcrumb-nav {
+    @apply text-sm text-slate-500 flex items-center flex-wrap gap-2 mb-3;
+  }
+  .breadcrumb-separator {
+    @apply text-slate-300;
+  }
+
+  /* حقول واستمارة التسعير السريع */
+  .form-label {
+    @apply block text-sm font-bold text-slate-200 mb-1.5;
+  }
+  .form-input {
+    @apply w-full px-4 py-3 rounded-xl bg-brand-900/80 border border-brand-700 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-gold-400 focus:border-transparent text-sm transition-all;
+  }
+
+  /* شريط الترويسة */
+  .site-header {
+    @apply sticky top-0 bg-white/95 backdrop-blur-md z-40 border-b border-slate-100 transition-all duration-200;
+  }
+  .site-header.scrolled {
+    @apply shadow-md border-slate-200;
+  }
+}

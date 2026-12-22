@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" fill="none">
+  <defs>
+    <linearGradient id="disBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+    <filter id="disSh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F2744" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" rx="20" fill="url(#disBg)"/>
+
+  <!-- أرضية الغرفة الباركيه -->
+  <rect x="0" y="320" width="600" height="80" fill="#E2E8F0"/>
+  <line x1="0" y1="320" x2="600" y2="320" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- خزانة ملابس عصرية قيد الفك والتركيب الهندسي الدقيق -->
+  <g transform="translate(80, 80)" filter="url(#disSh)">
+    <!-- الهيكل الخارجي للدولاب -->
+    <rect x="0" y="0" width="220" height="240" rx="6" fill="url(#woodGrad)"/>
+    <!-- الرفوف الداخلية المقسمة -->
+    <rect x="15" y="15" width="90" height="210" fill="#B45309"/>
+    <line x1="15" y1="70" x2="105" y2="70" stroke="#78350F" stroke-width="4"/>
+    <line x1="15" y1="130" x2="105" y2="130" stroke="#78350F" stroke-width="4"/>
+    <!-- درفة الباب المفككة والمرقمة -->
+    <g transform="translate(115, 15)">
+      <rect x="0" y="0" width="90" height="210" fill="#D97706"/>
+      <circle cx="15" cy="105" r="4" fill="#FDE68A"/>
+      <!-- مفصلات هيدروليكية دقيقة -->
+      <rect x="75" y="30" width="12" height="18" rx="2" fill="#475569"/>
+      <rect x="75" y="160" width="12" height="18" rx="2" fill="#475569"/>
+      <!-- ملصق ترقيم لضمان إعادة التركيب المثالي -->
+      <circle cx="45" cy="40" r="12" fill="#FFFFFF"/>
+      <text x="45" y="44" font-family="'Cairo', sans-serif" font-size="11" font-weight="900" fill="#0F2744" text-anchor="middle">#1</text>
+    </g>
+  </g>
+
+  <!-- أدوات النجارة والمفكات الاحترافية (درل لاسلكي، صندوق أدوات) -->
+  <g transform="translate(340, 130)" filter="url(#disSh)">
+    <!-- صندوق العدة المتكامل -->
+    <rect x="20" y="90" width="190" height="100" rx="8" fill="#1E3A8A"/>
+    <rect x="20" y="70" width="190" height="20" rx="4" fill="#0F2744"/>
+    <!-- مقبض الصندوق وقفل الأمان الذهبي -->
+    <rect x="85" y="55" width="60" height="15" rx="4" fill="#475569"/>
+    <rect x="105" y="85" width="20" height="14" rx="2" fill="#FBBF24"/>
+
+    <!-- درل كهربائي بطارية (Cordless Drill) مائل احترافي -->
+    <g transform="translate(60, -30)">
+      <path d="M20 50 L80 50 L95 65 L95 85 L60 85 L45 130 L15 125 L30 85 L20 85 Z" fill="#D97706"/>
+      <!-- بطارية الدرل -->
+      <rect x="10" y="120" width="45" height="25" rx="4" fill="#0F2744"/>
+      <!-- رأس المفك والريشة الدقيقة -->
+      <rect x="95" y="68" width="30" height="6" fill="#94A3B8"/>
+      <polygon points="125,65 140,71 125,77" fill="#64748B"/>
+    </g>
+  </g>
+
+  <!-- شارة نجارين فلبينيين ومصريين خبراء -->
+  <g transform="translate(340, 40)">
+    <rect x="0" y="0" width="220" height="54" rx="14" fill="#FFFFFF" filter="url(#disSh)"/>
+    <circle cx="28" cy="27" r="16" fill="#FEF3C7"/>
+    <path d="M20 27 L28 19 L36 27 L28 35 Z" fill="#D97706"/>
+    <text x="54" y="24" font-family="'Cairo', sans-serif" font-size="12" font-weight="800" fill="#0F2744">فنيون ونجارون متخصصون</text>
+    <text x="54" y="42" font-family="'Cairo', sans-serif" font-size="11" font-weight="600" fill="#D97706">غرف نوم، مطابخ، ومكيفات</text>
+  </g>
+</svg>

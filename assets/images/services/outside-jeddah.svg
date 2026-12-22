@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" fill="none">
+  <defs>
+    <linearGradient id="outBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <filter id="outSh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F2744" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" rx="20" fill="url(#outBg)"/>
+
+  <!-- خريطة المملكة العربية السعودية والربط السريع بين جدة والمدن الكبرى -->
+  <g transform="translate(60, 40)" filter="url(#outSh)">
+    <rect x="0" y="0" width="480" height="320" rx="16" fill="#FFFFFF"/>
+    
+    <!-- شبه الجزيرة العربية التوضيحية -->
+    <path d="M40 80 Q 120 40, 360 40 Q 440 60, 440 220 Q 360 280, 260 290 Q 140 290, 60 220 Q 30 150, 40 80 Z" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+
+    <!-- نقطة انطلاق رحلان: جدة -->
+    <g transform="translate(110, 170)">
+      <circle cx="0" cy="0" r="18" fill="#1E3A8A"/>
+      <circle cx="0" cy="0" r="8" fill="#FBBF24"/>
+      <text x="0" y="32" font-family="'Cairo', sans-serif" font-size="14" font-weight="900" fill="#0F2744" text-anchor="middle">جدة (نقطة الانطلاق)</text>
+    </g>
+
+    <!-- نقطة الرياض -->
+    <g transform="translate(290, 140)">
+      <circle cx="0" cy="0" r="14" fill="#0F2744"/>
+      <circle cx="0" cy="0" r="6" fill="#10B981"/>
+      <text x="0" y="26" font-family="'Cairo', sans-serif" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">الرياض</text>
+    </g>
+
+    <!-- نقطة مكة والمدينة -->
+    <g transform="translate(140, 190)">
+      <circle cx="0" cy="0" r="10" fill="#0F2744"/>
+      <circle cx="0" cy="0" r="4" fill="#10B981"/>
+      <text x="-5" y="-14" font-family="'Cairo', sans-serif" font-size="11" font-weight="700" fill="#1E293B">مكة المكرمة</text>
+    </g>
+    <g transform="translate(130, 95)">
+      <circle cx="0" cy="0" r="10" fill="#0F2744"/>
+      <circle cx="0" cy="0" r="4" fill="#10B981"/>
+      <text x="-10" y="-14" font-family="'Cairo', sans-serif" font-size="11" font-weight="700" fill="#1E293B">المدينة المنورة</text>
+    </g>
+
+    <!-- نقطة الدمام والشرقية -->
+    <g transform="translate(400, 120)">
+      <circle cx="0" cy="0" r="12" fill="#0F2744"/>
+      <circle cx="0" cy="0" r="5" fill="#10B981"/>
+      <text x="0" y="25" font-family="'Cairo', sans-serif" font-size="11" font-weight="800" fill="#1E293B" text-anchor="middle">الدمام والخبر</text>
+    </g>
+
+    <!-- خطوط السفر والشحن السريع -->
+    <path d="M110 170 Q 200 130, 290 140" stroke="#D97706" stroke-width="4" stroke-dasharray="8,6"/>
+    <path d="M290 140 L 400 120" stroke="#D97706" stroke-width="3" stroke-dasharray="8,6"/>
+    <path d="M110 170 L 140 190" stroke="#2563EB" stroke-width="3"/>
+    <path d="M110 170 L 130 95" stroke="#2563EB" stroke-width="3"/>
+  </g>
+
+  <!-- شارة شحن بين المدن -->
+  <g transform="translate(30, 20)">
+    <rect x="0" y="0" width="190" height="48" rx="12" fill="#FFFFFF" filter="url(#outSh)"/>
+    <circle cx="24" cy="24" r="14" fill="#FEF3C7"/>
+    <path d="M18 24 L22 28 L30 20" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="46" y="22" font-family="'Cairo', sans-serif" font-size="11" font-weight="800" fill="#0F2744">شحن لكافة مدن المملكة</text>
+    <text x="46" y="38" font-family="'Cairo', sans-serif" font-size="10" font-weight="600" fill="#D97706">رحلات مجهزة يومياً وأسبوعياً</text>
+  </g>
+</svg>
