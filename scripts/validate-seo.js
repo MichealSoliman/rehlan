@@ -26,6 +26,11 @@ const pages = [
   { file: 'areas/furniture-moving-al-hamra-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-al-hamra-jeddah/' },
   { file: 'areas/furniture-moving-al-salamah-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-al-salamah-jeddah/' },
   { file: 'areas/furniture-moving-al-marwah-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-al-marwah-jeddah/' },
+  { file: 'areas/furniture-moving-al-rayyan-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-al-rayyan-jeddah/' },
+  { file: 'areas/furniture-moving-al-rehab-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-al-rehab-jeddah/' },
+  { file: 'areas/furniture-moving-madain-al-fahd-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-madain-al-fahd-jeddah/' },
+  { file: 'areas/furniture-moving-bryman-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-bryman-jeddah/' },
+  { file: 'areas/furniture-moving-taibah-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-taibah-jeddah/' },
   { file: 'cities/index.html', url: 'https://rehlan.com/cities/' },
   { file: 'cities/jeddah-to-riyadh-furniture-moving/index.html', url: 'https://rehlan.com/cities/jeddah-to-riyadh-furniture-moving/' },
   { file: 'cities/jeddah-to-dammam-furniture-moving/index.html', url: 'https://rehlan.com/cities/jeddah-to-dammam-furniture-moving/' },
@@ -174,7 +179,7 @@ if (!fs.existsSync(sitemapPath)) {
       totalErrors++;
     }
   });
-  console.log('✅ sitemap.xml يحتوي على كافة الروابط الـ 18 المعتمدة.');
+  console.log(`✅ sitemap.xml يحتوي على كافة الروابط المعتمدة (${pages.length}).`);
 }
 
 // فحص robots.txt
