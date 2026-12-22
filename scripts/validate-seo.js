@@ -145,6 +145,21 @@ pages.forEach((pageInfo) => {
   console.log(`  ✅ فحص الصفحة مكتمل وناجح.`);
 });
 
+// فحص كود الإحصائيات في كل صفحات HTML (بما فيها أي صفحة جديدة)
+const trackingTag = '<script src="https://panel.deraalharam.com/t.js" data-site="eb25e2edad8a56a9" async></script>';
+const findHtml = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+  if (entry.name === 'node_modules' || entry.name.startsWith('.')) return [];
+  const full = path.join(dir, entry.name);
+  if (entry.isDirectory()) return findHtml(full);
+  return entry.name.endsWith('.html') ? [full] : [];
+});
+findHtml(rootDir).forEach((file) => {
+  if (fs.readFileSync(file, 'utf8').split(trackingTag).length !== 2) {
+    console.error(`❌ كود الإحصائيات مفقود أو مكرر: ${path.relative(rootDir, file)}`);
+    totalErrors++;
+  }
+});
+
 // فحص sitemap.xml
 console.log('\n🔍 فحص ملف sitemap.xml...');
 const sitemapPath = path.join(rootDir, 'sitemap.xml');
