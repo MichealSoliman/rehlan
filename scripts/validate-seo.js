@@ -35,7 +35,9 @@ const pages = [
   { file: 'cities/jeddah-to-riyadh-furniture-moving/index.html', url: 'https://rehlan.com/cities/jeddah-to-riyadh-furniture-moving/' },
   { file: 'cities/jeddah-to-dammam-furniture-moving/index.html', url: 'https://rehlan.com/cities/jeddah-to-dammam-furniture-moving/' },
   { file: 'cities/jeddah-to-makkah-furniture-moving/index.html', url: 'https://rehlan.com/cities/jeddah-to-makkah-furniture-moving/' },
-  { file: 'cities/jeddah-to-madinah-furniture-moving/index.html', url: 'https://rehlan.com/cities/jeddah-to-madinah-furniture-moving/' }
+  { file: 'cities/jeddah-to-madinah-furniture-moving/index.html', url: 'https://rehlan.com/cities/jeddah-to-madinah-furniture-moving/' },
+  { file: 'blog/index.html', url: 'https://rehlan.com/blog/' },
+  { file: 'blog/bedroom-moving-jeddah/index.html', url: 'https://rehlan.com/blog/bedroom-moving-jeddah/' }
 ];
 
 console.log('=====================================================');
@@ -214,7 +216,7 @@ if (!fs.existsSync(p404Path)) {
 
 console.log('\n=====================================================');
 if (totalErrors === 0) {
-  console.log('🎉 تهانينا! جميع الاختبارات الـ 18 اجتازت الفحص بنجاح 100%!');
+  console.log('🎉 تهانينا! جميع الاختبارات اجتازت الفحص بنجاح 100%!');
   console.log('الموقع جاهز تماماً للنشر والفهرسة في Google.');
 } else {
   console.error(`⚠️ تم العثور على ${totalErrors} أخطاء تحتاج إلى معالجة.`);
