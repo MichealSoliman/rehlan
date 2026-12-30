@@ -38,6 +38,7 @@ const pages = [
   { file: 'cities/jeddah-to-madinah-furniture-moving/index.html', url: 'https://rehlan.com/cities/jeddah-to-madinah-furniture-moving/' },
   { file: 'areas/furniture-moving-al-rabwah-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-al-rabwah-jeddah/' },
   { file: 'blog/appliances-moving-preparation/index.html', url: 'https://rehlan.com/blog/appliances-moving-preparation/' },
+  { file: 'areas/furniture-moving-al-rawabi-jeddah/index.html', url: 'https://rehlan.com/areas/furniture-moving-al-rawabi-jeddah/' },
   { file: 'blog/index.html', url: 'https://rehlan.com/blog/' },
   { file: 'blog/bedroom-moving-jeddah/index.html', url: 'https://rehlan.com/blog/bedroom-moving-jeddah/' }
 ];
